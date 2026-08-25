@@ -9,6 +9,9 @@ This proof of concept starts with external embed renderers:
   version-independent handler and registry contract.
 - [`@social-app-community/embed-tangled-string`](packages/embed-tangled-string)
   renders `sh.tangled.string` records referenced by external link embeds.
+- [`@social-app-community/embed-plyr`](packages/embed-plyr) renders plyr.fm
+  tracks, albums, and playlists from `fm.plyr.track` and `fm.plyr.list`
+  records, with an optional host-supplied iframe player.
 
 The packages are currently unpublished at version `0.0.0`. A consuming app is
 expected to provide a narrow adapter for its theme, link and text components,
