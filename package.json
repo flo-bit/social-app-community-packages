@@ -10,7 +10,7 @@
     "build": "pnpm --recursive build",
     "test": "vitest run",
     "typecheck": "pnpm --recursive build && pnpm --recursive typecheck",
-    "publint": "publint packages/embed-kit && publint packages/embed-tangled-string",
+    "publint": "publint packages/embed-kit && publint packages/embed-tangled-string && publint packages/embed-plyr",
     "check": "pnpm typecheck && pnpm test && pnpm publint && pnpm prettier",
     "prettier": "prettier --check .",
     "prettier:write": "prettier --write ."
